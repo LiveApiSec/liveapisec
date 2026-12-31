@@ -1,5 +1,7 @@
 # liveapisec-mcp — MCP server for LiveAPISec
 
+<!-- mcp-name: io.github.LiveApiSec/liveapisec-mcp -->
+
 Model Context Protocol (MCP) server that exposes the **LiveAPISec Developer API**
 as tools for AI agents (Claude Desktop, Cursor, Codex, pi, …). One package, two
 transports:

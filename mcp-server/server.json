@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.LiveApiSec/liveapisec-mcp",
+  "title": "LiveAPISec",
+  "description": "Run and read API security scans from AI agents: findings, CI verdict, compliance, certificates.",
+  "version": "0.1.1",
+  "repository": {
+    "url": "https://github.com/LiveApiSec/liveapisec-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://liveapisec.com/docs#mcp",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "liveapisec-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.liveapisec.com/mcp"
+    }
+  ]
+}
